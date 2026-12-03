@@ -1,3 +1,4 @@
+/*스위치 1-4번은 디지털 3,4,5,6 , LED 는 디지털 7+330 저항연결*/
 #define SW1 3
 #define SW2 4
 #define SW3 5
